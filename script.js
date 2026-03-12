@@ -1,4 +1,3 @@
-
 let count = 0
 let countEl = document.getElementById("countDisplay")
 let saveEl= document.getElementById("save-el")
@@ -21,25 +20,3 @@ function save() {
 
 /*let welcomeEl = document.getElementById("welcome-el")
 welcomeEl.innerText = greeting + name + "😊"*/
-                                        
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
